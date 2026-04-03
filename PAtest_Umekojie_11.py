@@ -4,3 +4,8 @@ This program will test for city and country then test for city, country and poup
 4/2/2026"""
 
 from PA_Umekojie_11 import city_county, city_country_population
+
+def test_city_country():
+    formatted_city_country = city_country('santiago', 'chile')
+    assert formatted_city_country == 'santiago, chile'
+    
